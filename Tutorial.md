@@ -26,7 +26,7 @@ While connected to the Comitup Access Point, browse to 'http://10.42.0.1' (or to
 
 ### Start Computing!
 
-Connect you computer/phone/tablet to the same Access Point. Use a [Zeroconf Browser](ZeroconfBrowser) to identify the Raspberry Pi IP address. Use [SSH](SSH) to open a terminal session.
+Connect you computer/phone/tablet to the same Access Point. Use a [Zeroconf Browser](../ZeroconfBrowser) to identify the Raspberry Pi IP address. Use [SSH](../SSH) to open a terminal session.
 
 A good first step at this point is to update your operating system to the latest packages:
 
