@@ -1,5 +1,5 @@
 
-### Download the Comitup ROM image
+### Download the Comitup Image
 
 Find the link on the [Comitup Home Page](https://davesteele.github.io/comitup/) for the Bittorrent download link.
 You will need a [Bittorrent Client](https://www.google.com/#q=which+bittorrent+client+to+use&tbs=qdr:y) for the download.
