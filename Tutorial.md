@@ -8,6 +8,8 @@ Once the image is downloaded, use an [unzip](https://www.google.com/#q=unzip+cli
 
 ### Copy the image to a microSD card
 
+The microSD card must be larger than 4GB.
+
 For Windows, this is covered in the [Raspberry Pi Quick Start Guide](http://www.raspberrypitutorials.yolasite.com/resources/quick-start-guide-v1.1.pdf), steps 3 & 4.
 
 The Raspberry Pi Website has copying instructions for [Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md), [Mac OS](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md), and [Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md).
