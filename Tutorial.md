@@ -32,7 +32,7 @@ Insert the microSD card into the Raspberry Pi 3, and apply power. The first boot
 
 ### Connect to the Comitup Hotspot
 
-Using a Wifi-enabled computer, smart phone, or tablet, view a list of available Wifi Access Points. You should see one named 'comitup-' followed by 4 digits. Connect to this Hotspot.
+Using a Wifi-enabled computer, smart phone, or tablet, view a list of available Wifi Access Points. You should see one named 'comitup-' followed by 4 digits (remember this number). Connect to this Hotspot.
 
 ### Connect the Raspberry Pi to your Wifi Access Point
 
@@ -40,7 +40,7 @@ While connected to the Comitup Access Point, browse to http://comitup.local (or 
 
 ### Start Computing!
 
-Connect you computer/phone/tablet to the same Access Point. Use a [Zeroconf Browser](ZeroconfBrowser) to identify the Raspberry Pi IP address. Use [SSH](SSH) to open a terminal session, using the user "pi" and the password "raspberry".
+Connect your computer/phone/tablet to the same Access Point. Use [SSH](SSH) to open a terminal session pi@comitup-&lt;nnnn&gt;.local, where &lt;nnnn&gt; is the 4 digits from the access point earlier. If the name is not recognized, use a [Zeroconf Browser](ZeroconfBrowser) to identify the Raspberry Pi IP address. Use "pi" user password "raspberry".
 
 A good first step at this point is to update your operating system to the latest packages:
 
