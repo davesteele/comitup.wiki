@@ -1,8 +1,20 @@
+### Get any required Host software
+
+The host device will need a web browser and a Secure Shell (SSH) application. For some operating systems, a [Zeroconf Browser](ZeroconfBrowser) is needed. Refer to the table.
+
+| OS | SSH | ZeroConf Browser |
+|----|-----|------------------|
+| Windows | [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) | [Bonjour Browser](https://hobbyistsoftware.com/bonjourbrowser) |
+| Mac | (included) | (not required) |
+| Linux | (included) | avahi-discover (not required) |
+| IOS | [Termius](https://www.termius.com/download/) | (not required) |
+| Android | [JuiceSSH](https://play.google.com/store/apps/details?id=com.sonelli.juicessh) | [ZeroConf Browser](https://play.google.com/store/apps/details?id=com.melloware.zeroconf) (optional) |
+
 
 ### Download the Comitup Image
 
-Find the link on the [Comitup Home Page](https://davesteele.github.io/comitup/) for the Bittorrent download.
-You will need a [Bittorrent Client](https://www.google.com/#q=which+bittorrent+client+to+use&tbs=qdr:y) for the download.
+Find the link on the [Comitup Home Page](https://davesteele.github.io/comitup/) for the download links.
+You may need a [Bittorrent Client](https://www.google.com/#q=which+bittorrent+client+to+use&tbs=qdr:y) for the download.
 
 Once the image is downloaded, use an [unzip](https://www.google.com/#q=unzip+client&tbs=qdr:y) utility to restore the original image.
 
@@ -24,7 +36,7 @@ Using a Wifi-enabled computer, smart phone, or tablet, view a list of available 
 
 ### Connect the Raspberry Pi to your Wifi Access Point
 
-While connected to the Comitup Access Point, browse to 'http://10.42.0.1' (or to 'comitup.local', if you are using a Mac). You should see a list of available Access Points. Select one, enter a password if necessary, and click on 'Connect'.
+While connected to the Comitup Access Point, browse to http://comitup.local (or to 'http://10.42.0.1', if that doesn't work). You should see a list of available Access Points. Select one, enter a password if necessary, and click on 'Connect'.
 
 ### Start Computing!
 
