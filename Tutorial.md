@@ -34,13 +34,17 @@ Insert the microSD card into the Raspberry Pi 3, and apply power. The first boot
 
 Using a Wifi-enabled computer, smart phone, or tablet, view a list of available Wifi Access Points. You should see one named 'comitup-' followed by 4 digits (remember this number). Connect to this Hotspot.
 
+If all you want to do is connect with the Pi, you are done at this point. Connect via ssh to pi@raspberrypi.local or pi@comitup-&lt;nnnn&gt;.local, or to pi@10.42.0.1. If you want your Pi and workstation to also have connectivity to the Internet, continue to the next step.
+
 ### Connect the Raspberry Pi to your Wifi Access Point
 
-While connected to the Comitup Access Point, browse to http://comitup.local (or to 'http://10.42.0.1', if that doesn't work). You should see a list of available Access Points. Select one, enter a password if necessary, and click on 'Connect'.
+While connected to the Comitup Access Point, browse to http://comitup-&lt;nnnn&gt;.local (using the 4 digits from earlier) or to 'http://raspberrypi.local'. If you are using an operating system that does not understand these ',local' addresses, you can cheat and use http://10.42.0.1.
+
+You should see a list of available Access Points. Select one, enter a password if necessary, and click on 'Connect'.
 
 ### Start Computing!
 
-Connect your computer/phone/tablet to the same Access Point. Use [SSH](SSH) to open a terminal session pi@comitup-&lt;nnnn&gt;.local, where &lt;nnnn&gt; is the 4 digits from the access point earlier. If the name is not recognized, use a [Zeroconf Browser](ZeroconfBrowser) to identify the Raspberry Pi IP address. Use "pi" user password "raspberry".
+Connect your computer/phone/tablet to the same Access Point. Use [SSH](SSH) to open a terminal session to pi@raspberrypi.local, or to pi@comitup-&lt;nnnn&gt;.local, where &lt;nnnn&gt; is the 4 digits from the access point earlier. If the name is not recognized, use a [Zeroconf Browser](ZeroconfBrowser) to identify the Raspberry Pi IP address. Use "pi" user password "raspberry".
 
 A good first step at this point is to update your operating system to the latest packages:
 
