@@ -44,7 +44,7 @@ You should see a list of available Access Points. Select one, enter a password i
 
 ### Start Computing!
 
-Connect your computer/phone/tablet to the same Access Point. Use [SSH](SSH) to open a terminal session to pi@raspberrypi.local, or to pi@comitup-&lt;nnnn&gt;.local, where &lt;nnnn&gt; is the 4 digits from the access point earlier. If the name is not recognized, use a [Zeroconf Browser](ZeroconfBrowser) to identify the Raspberry Pi IP address. Use "pi" user password "raspberry".
+Connect your computer/phone/tablet to the same Access Point. Use [SSH](SSH) to open a terminal session to pi@raspberrypi.local, or to pi@comitup-&lt;nnnn&gt;.local, where &lt;nnnn&gt; is the 4 digits from the access point earlier. If the name is not recognized, use a [Zeroconf Browser](ZeroconfBrowser) to identify the Raspberry Pi IP address.
 
 A good first step at this point is to update your operating system to the latest packages:
 
@@ -52,7 +52,7 @@ A good first step at this point is to update your operating system to the latest
     sudo apt-get upgrade
     sudo apt-get dist-upgrade
 
-Be sure to change the "pi" user password:
+The default password for the "pi" user is "raspberry". Be sure to change it once you have logged in:
 
     passwd
 
