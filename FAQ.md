@@ -5,7 +5,7 @@ Wifi Hardware support for 'Access Point Mode' is iffy. It just so happens that t
 
 **Will it work with my USB Ethernet Adapter?**
 
-I haven't had much luck with off-the-shelf USB Wifi adapters working with Comitup. At a minimum, it must include "AP" in the list of "Supported Interface Modes" returned by:
+I haven't had much luck with off-the-shelf USB Wifi adapters working with Comitup. At a minimum, it must include "AP" in the list of "Supported interface modes" returned by:
 
     sudo iw list
 
