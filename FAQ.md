@@ -10,3 +10,7 @@ Since the software is dependent on the Wifi adapter, the answer is "it depends".
     sudo iw list
 
 I've gotten the [KOOTEK KT-RPWF](https://www.amazon.com/gp/product/B00FWMEFES/) (RTL8188CUS chipset) adapter working with a Raspberry Pi 2.
+
+**I don't want to download the OS image. Can I just install the package to my Raspbian instance?**
+
+[Yes](https://github.com/davesteele/comitup/wiki/Installing-Comitup)
