@@ -38,7 +38,7 @@ If all you want to do is connect with the Pi, you are done at this point. Connec
 
 ### Connect the Raspberry Pi to your Wifi Access Point
 
-While connected to the Comitup Access Point, browse to http://comitup-&lt;nnnn&gt;.local (using the 4 digits from earlier) or to 'http://raspberrypi.local'. If you are using an operating system that does not understand these ',local' addresses, you can cheat and use http://10.42.0.1.
+While connected to the Comitup Access Point, browse to http://comitup-nnnn.local (using the 4 digits from earlier) or to 'http://raspberrypi.local'. If you are using an operating system that does not understand these ',local' addresses, you can cheat and use http://10.42.0.1.
 
 You should see a list of available Access Points. Select one, enter a password if necessary, and click on 'Connect'.
 
