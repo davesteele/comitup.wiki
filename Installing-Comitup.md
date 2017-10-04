@@ -2,6 +2,6 @@ The easiest way to get up and running with Comitup is to [download](https://gith
 
 If you prefer, you can install the package to an existing Raspbian installation:
 
-1. Install the *comitup* package. It is included in Stretch. Newer(better) versions are available via the [Comitup Repsitory](https://davesteele.github.io/comitup/ppa.html).
+1. Install the *comitup* package. It is included in Stretch. Newer(better) versions are available via the [Comitup Repository](https://davesteele.github.io/comitup/ppa.html).
 1. Allow NetworkManager to manage the wifi interface by removing the reference to it from */etc/network/interfaces*.
 1. Enable ssh by creating the file */boot/ssh*.
