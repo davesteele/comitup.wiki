@@ -14,6 +14,9 @@ I've gotten the [KOOTEK KT-RPWF](https://www.amazon.com/gp/product/B00FWMEFES/) 
 The RaLink Technology RT5370 chipset works, except that it does not provide an available AP list when in AP mode. You 
 can still enter an SSID manually.
 
+For devices which don't return an AP list when in AP mode, adding a second wifi adapter can help. Comitup
+will query both for the list.
+
 **I don't want to download the OS image. Can I just install the package to my Raspbian instance?**
 
 [Yes](https://github.com/davesteele/comitup/wiki/Installing-Comitup)
