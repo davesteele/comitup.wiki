@@ -11,6 +11,9 @@ Since the software is dependent on the Wifi adapter, the answer is "it depends".
 
 I've gotten the [KOOTEK KT-RPWF](https://www.amazon.com/gp/product/B00FWMEFES/) (RTL8188CUS chipset) adapter working with a Raspberry Pi 2.
 
+The RaLink Technology RT5370 chipset works, except that it does not provide an available AP list when in AP mode. You 
+can still enter an SSID manually.
+
 **I don't want to download the OS image. Can I just install the package to my Raspbian instance?**
 
 [Yes](https://github.com/davesteele/comitup/wiki/Installing-Comitup)
