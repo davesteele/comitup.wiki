@@ -2,7 +2,7 @@ If you are running on a Macintosh, or most Linux systems, you can access the tar
 
 On Windows, the [Bonjour Browser](http://hobbyistsoftware.com/bonjourbrowser) will provide this capability.
 
-For Linux, use the avahi-browse application in the avahi-utils package.
+For Linux, use the avahi-discover application in the avahi-discover package.
 
 Android users can use the [ZeroConf Browser](https://play.google.com/store/apps/details?id=com.melloware.zeroconf).
 
