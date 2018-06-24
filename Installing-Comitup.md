@@ -7,5 +7,5 @@ If you prefer, you can install the package to an existing Raspbian installation:
    `sudo apt-get install comitup`
 
    Newer(better) versions are available via the [Comitup Repository](https://davesteele.github.io/comitup/ppa.html).
-1. Allow NetworkManager to manage the wifi interfaces by removing references to them from */etc/network/interfaces*.
+1. Allow NetworkManager to manage the wifi interfaces by removing references to them from */etc/network/interfaces*. Also, rename or delete /etc/wpa_supplicant/wpa_supplicant.conf.
 1. Enable ssh by creating the file */boot/ssh*.
