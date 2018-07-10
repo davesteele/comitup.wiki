@@ -1,7 +1,7 @@
 
-**Why just the Raspberry Pi 3?**
+**Why just the Raspberry Pi 3 and Pi Zero W?**
 
-Wifi Hardware support for 'Access Point Mode' is iffy. It just so happens that the 802.11 chip in the Pi 3 supports it fairly well. Many USB adapters off-the-rack don't.
+Wifi Hardware support for 'Access Point Mode' is iffy. It just so happens that the 802.11 chip in the Pi 3 and the Zero W models support it fairly well. Many USB adapters off-the-rack don't.
 
 **Will it work with my USB Ethernet Adapter on a different kind of Raspberry Pi?**
 
