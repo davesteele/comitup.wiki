@@ -9,7 +9,7 @@ Since the software is dependent on the Wifi adapter, the answer is "it depends".
 
     sudo iw list
 
-I've gotten the [KOOTEK KT-RPWF](https://www.amazon.com/gp/product/B00FWMEFES/) (RealTek RTL8188CUS chipset) adapter working with a Raspberry Pi 2.
+I've gotten the [KOOTEK KT-RPWF](https://www.amazon.com/gp/product/B00FWMEFES/) (RealTek [RTL8188CUS](https://www.amazon.com/s/ref=nb_sb_noss_2?url=search-alias%3Delectronics&field-keywords=RTL8188CUS) chipset) adapter working with a Raspberry Pi 2.
 
 The RaLink Technology RT5370 chipset works, except that it does not provide an available AP list when in AP mode. You 
 can still enter an SSID manually.
