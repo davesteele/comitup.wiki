@@ -19,4 +19,8 @@ will query both for the list.
 
 **I don't want to download the OS image. Can I just install the package to my Raspbian instance?**
 
-[Yes](https://github.com/davesteele/comitup/wiki/Installing-Comitup)
+[Yes](https://github.com/davesteele/comitup/wiki/Installing-Comitup). Older versions are also available in the Raspbian repository.
+
+**Can Comitup work with a read-only filesystem?**
+
+Comitup can be made to avoid writing to disk, but it works with NetworkManager, which cannot. Once the upstream WiFi is configured, disable the comitup service, or uninstall the package before locking down the filesystem.
