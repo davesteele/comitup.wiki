@@ -10,6 +10,9 @@ The host device will need a web browser and a Secure Shell (SSH) application. Fo
 | IOS | [Termius](https://www.termius.com/download/) | (not required) |
 | Android | [JuiceSSH](https://play.google.com/store/apps/details?id=com.sonelli.juicessh) | [ZeroConf Browser](https://play.google.com/store/apps/details?id=com.melloware.zeroconf) (optional) |
 
+### Equip the Target
+
+Comitup is primarily intended for Raspberry Pi models with built-in Wifi. Otherwise, you will need to take some care in [selecting](https://github.com/davesteele/comitup/wiki/FAQ) the Wifi Adapter.
 
 ### Download the Comitup Image
 
@@ -26,19 +29,19 @@ For Windows, this is covered in the [Raspberry Pi Quick Start Guide](http://www.
 
 The Raspberry Pi Website has copying instructions for [Linux](https://www.raspberrypi.org/documentation/installation/installing-images/linux.md), [Mac OS](https://www.raspberrypi.org/documentation/installation/installing-images/mac.md), and [Windows](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md).
 
-### Boot the Raspberry Pi 3
+### Boot the Raspberry Pi
 
-Insert the microSD card into the Raspberry Pi 3, and apply power. The first boot will take a couple of minutes, while the system makes some initial configuration changes.
+Insert the microSD card into the Raspberry Pi, and apply power. The first boot will take a couple of minutes, while the system makes some initial configuration changes.
 
 ### Connect to the Comitup Hotspot
 
-Using a Wifi-enabled computer, smart phone, or tablet, view a list of available Wifi Access Points. You should see one named 'comitup-' followed by 4 digits (remember this number). Connect to this Hotspot.
+Using a Wifi-enabled computer, smart phone, or tablet, view a list of available Wifi Access Points. You should see one named 'comitup-' followed by a number of digits (remember this number). Connect to this Hotspot.
 
 If all you want to do is connect with the Pi, you are done at this point. Connect via ssh to pi@raspberrypi.local or pi@comitup-&lt;nnnn&gt;.local, or to pi@10.42.0.1. If you want your Pi and workstation to also have connectivity to the Internet, continue to the next step.
 
 ### Connect the Raspberry Pi to your Wifi Access Point
 
-While connected to the Comitup Access Point, browse to http://comitup-nnnn.local (using the 4 digits from earlier) or to 'http://raspberrypi.local'. If you are using an operating system that does not understand these ',local' addresses, you can cheat and use http://10.42.0.1.
+While connected to the Comitup Access Point, browse to http://comitup-nnnn.local (using the digits from earlier) or to 'http://raspberrypi.local'. If you are using an operating system that does not understand these ',local' addresses, you can cheat and use http://10.42.0.1.
 
 You should see a list of available Access Points. Select one, enter a password if necessary, and click on 'Connect'.
 
