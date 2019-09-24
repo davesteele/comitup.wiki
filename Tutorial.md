@@ -1,3 +1,5 @@
+This page describes how to install a Raspbian image containing the Comitup package - the preferred method for installing Comitup. It is also possible to [install the package](Installing Comitup) on an existing environment.
+
 ### Get any required Host software
 
 The host device will need a web browser and a Secure Shell (SSH) application. For some operating systems, a [Zeroconf Browser](ZeroconfBrowser) is needed. Refer to the table.
