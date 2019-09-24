@@ -1,4 +1,4 @@
-This page describes how to install a Raspbian image containing the Comitup package - the preferred method for installing Comitup. It is also possible to [install the package](Installing Comitup) on an existing environment.
+This page describes how to install a Raspbian image containing the Comitup package - the preferred method for installing Comitup. It is also possible to [install the package](Installing-Comitup) on an existing environment.
 
 ### Get any required Host software
 
