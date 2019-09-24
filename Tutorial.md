@@ -2,7 +2,7 @@ This page describes how to install a Raspbian image containing the Comitup packa
 
 ### Get any required Host software
 
-The host device will need a web browser and a Secure Shell (SSH) application. For some operating systems, a [Zeroconf Browser](ZeroconfBrowser) is needed. Refer to the table.
+The host device will need a web browser and a Secure Shell (SSH) application. For some operating systems, a [Zeroconf Browser](ZeroconfBrowser) is helpful. Refer to the table.
 
 | OS | SSH | ZeroConf Browser |
 |----|-----|------------------|
