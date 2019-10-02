@@ -4,6 +4,6 @@ On Windows, the [Bonjour Browser](http://hobbyistsoftware.com/bonjourbrowser) wi
 
 For Linux, use the avahi-discover application in the avahi-discover package.
 
-Android users can use the [ZeroConf Browser](https://play.google.com/store/apps/details?id=com.melloware.zeroconf).
+Android users can use the [Service Browser](https://play.google.com/store/apps/details?id=com.druk.servicebrowser).
 
 Using the browser, find the IP address associated with the Comitup Service.
