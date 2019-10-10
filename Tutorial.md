@@ -10,7 +10,7 @@ The host device will need a web browser and a Secure Shell (SSH) application. Fo
 | Mac | (included) | (not required) |
 | Linux | (included) | avahi-discover (not required) |
 | IOS | [Termius](https://www.termius.com/download/) | (not required) |
-| Android | [JuiceSSH](https://play.google.com/store/apps/details?id=com.sonelli.juicessh) | [Service Browser](https://play.google.com/store/apps/details?id=com.druk.servicebrowser) (optional) |
+| Android | [JuiceSSH](https://play.google.com/store/apps/details?id=com.sonelli.juicessh) | [he.net - Network Tools](https://play.google.com/store/apps/details?id=net.he.networktools) (optional) |
 
 ### Equip the Target
 
