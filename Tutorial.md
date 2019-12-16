@@ -47,7 +47,7 @@ If you want your Pi and workstation to also have connectivity to the Internet, c
 
 If your OS supports [captive portal](https://en.wikipedia.org/wiki/Captive_portal) detection, you will be automatically prompted by a web page to select an upstream Access Point. Such detection is supported by Android and IOS/Mac, and by Firefox on other operating systems. 
 
-Otherwise, while connected to the Comitup Access Point, browse to http://comitup-nn.local (using the digits from earlier) or to 'http://raspberrypi.local'. If you are using an operating system that does not understand these ',local' addresses, you can cheat and use http://10.41.0.1.
+Otherwise, while connected to the Comitup Access Point, browse to http://comitup-nn.local (using the digits from earlier) or to 'http://raspberrypi.local'. If you are using an operating system that does not understand these '.local' addresses, you can cheat and use http://10.41.0.1.
 
 You should see a list of available Access Points. Select one, enter a password if necessary, and click on 'Connect'.
 
