@@ -65,4 +65,6 @@ The default password for the "pi" user is "raspberry". Be sure to change it once
 
     passwd
 
+Your Pi will remember the WiFi configuration, and will automatically connect the next time you boot. If you configure it for multiple AP's/locations, it will find the correct AP and connect.
+
 Enjoy!
