@@ -1,0 +1,1 @@
+Some things to look into if your Rasbian Comitup install is not working: https://github.com/davesteele/comitup/issues/91#issuecomment-576462758
