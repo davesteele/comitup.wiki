@@ -24,3 +24,7 @@ will query both for the list.
 **Can Comitup work with a read-only filesystem?**
 
 Comitup can be made to avoid writing to disk, but it works with NetworkManager, which cannot. Once the upstream WiFi is configured, disable the comitup service, or uninstall the package before locking down the filesystem.
+
+**Under what circumstances does the hotspot start and terminate?**
+
+https://github.com/davesteele/comitup/issues/114
