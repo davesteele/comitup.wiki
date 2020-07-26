@@ -9,8 +9,7 @@ If you prefer, you can install the package to an existing Raspbian installation:
    Newer(better) versions are available via the [Comitup Repository](https://davesteele.github.io/comitup/ppa.html).
 1. Allow NetworkManager to manage the wifi interfaces by removing references to them from */etc/network/interfaces*.
 1. Rename or delete */etc/wpa_supplicant/wpa_supplicant.conf*.
-1. The *systemd.resolved* service should be disabled and masked.
-1. If the dnsmasq service is installed, it should be disabled, or configured to avoid localhost and the comitup-managed interfaces.
-1. Comitup uses a local configuration of the DHCP setup utility *dnsmasq* to handle the network configuration of devices connecting to the Comitup hotspot. If another service is camped on the DHCP port (67) for the hotspot wifi interface, Comitup's *dnsmasq* will not be able to start, and connected devices may not be able to negotiate a useful IP address. If this happens, the host port needs to be freed up. This _may_ be fixed by masking the global dnsmasq.service ("systemctl mask dnsmasq.service").
+1. The *systemd.resolved* service should be disabled and masked to avoid contention for providing DNS service.
+1. Comitup uses a local configuration of the DHCP setup utility *dnsmasq* to handle the network configuration of devices connecting to the Comitup hotspot. If another service is camped on the DHCP port (67) for the hotspot wifi interface, Comitup's *dnsmasq* will not be able to start, and connected devices may not be able to negotiate a useful IP address (this contention can also happen on the DNS port, 53). If this happens, the host port needs to be freed up. This _may_ be fixed by masking the global dnsmasq.service ("systemctl mask dnsmasq.service").
 1. Enable ssh by creating the file */boot/ssh*.
 1. Reboot.
