@@ -14,3 +14,22 @@ If you prefer, you can install the package to an existing Raspbian installation:
 1. Comitup uses a local configuration of the DHCP setup utility *dnsmasq* to handle the network configuration of devices connecting to the Comitup hotspot. If another service is camped on the DHCP port (67) for the hotspot wifi interface, Comitup's *dnsmasq* will not be able to start, and connected devices may not be able to negotiate a useful IP address (this contention can also happen on the DNS port, 53). If this happens, the host port needs to be freed up. This _may_ be fixed by masking the global dnsmasq.service ("systemctl mask dnsmasq.service"), or by disabling DHCP/DNS service on the HOTSPOT interface.
 1. Enable ssh by creating the file */boot/ssh*.
 1. Reboot.
+
+TL;DR
+
+As root:
+
+    wget https://davesteele.github.io/comitup/latest/davesteele-comitup-apt-source_latest.deb
+    dpkg -i --force-all davesteele-comitup-apt-source_latest.deb
+    rm davesteele-comitup-apt-source_latest.deb
+    apt-get update
+    apt-get install comitup comitup-watch
+    rm /etc/network/interfaces
+    systemctl mask dnsmasq.service
+    systemctl mask systemd-resolved.service
+    systemctl mask dhcpd.service
+    systemctl mask dhcpcd.service
+    systemctl mask wpa-supplicant.service
+    touch /boot/ssh
+
+Reboot
