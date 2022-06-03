@@ -6,7 +6,7 @@ If you prefer, you can install the package to an existing Raspbian installation:
 
    `sudo apt-get install comitup`
 
-   Newer(better) versions are available via the [Comitup Repository](https://davesteele.github.io/comitup/ppa.html). This applies particularly to those running Buster.
+   Newer(better) versions are available via the [Comitup Repository](https://davesteele.github.io/comitup/ppa.html), which also has important fixes to support packages. This applies particularly to those running Buster.
 1. Allow NetworkManager to manage the wifi interfaces by removing references to them from */etc/network/interfaces*.
 1. Rename or delete */etc/wpa_supplicant/wpa_supplicant.conf*.
 1. The *systemd.resolved* service should be disabled and masked to avoid contention for providing DNS service.
