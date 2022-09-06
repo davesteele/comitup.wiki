@@ -1,6 +1,6 @@
 The easiest way to get up and running with Comitup is to [download](https://github.com/davesteele/comitup/wiki/Tutorial#download-the-comitup-image) the Comitup img file and burn it to an SD card.
 
-If you prefer, you can install the package to an existing Raspbian installation:
+If you prefer, you can install the package to an existing Raspbios installation:
 
 1. Install the *comitup* package. It is included in Stretch and newer. 
 
