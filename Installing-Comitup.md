@@ -33,3 +33,5 @@ As root:
     touch /boot/ssh
 
 Reboot
+
+There is a user-submitted [script](https://github.com/davesteele/comitup/issues/215) to automate this process.
