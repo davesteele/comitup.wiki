@@ -9,7 +9,7 @@ If you prefer, you can install the package to an existing Raspbios installation:
    Newer(better) versions are available via the [Comitup Repository](https://davesteele.github.io/comitup/ppa.html), which also has **important fixes** to support packages. This applies particularly to those running Buster.
 1. Allow NetworkManager to manage the wifi interfaces by removing references to them from */etc/network/interfaces*.
 1. Rename or delete */etc/wpa_supplicant/wpa_supplicant.conf*.
-1. The *systemd.resolved* service should be disabled and masked to avoid contention for providing DNS service.
+1. The *systemd.resolved* service should be disabled and masked to avoid contention for providing DNS service. EDIT - there is a reported [alternate method](https://github.com/davesteele/comitup/issues/209#issuecomment-1209916831) to keep the service from interfering.
 1. The line `dns=dnsmasq` should not be in _/etc/NetworkManager/NetworkManager.conf_.
 1. Comitup uses a local configuration of the DHCP setup utility *dnsmasq* to handle the network configuration of devices connecting to the Comitup hotspot. If another service is camped on the DHCP port (67) for the hotspot wifi interface, Comitup's *dnsmasq* will not be able to start, and connected devices may not be able to negotiate a useful IP address (this contention can also happen on the DNS port, 53). If this happens, the host port needs to be freed up. This _may_ be fixed by masking the global dnsmasq.service ("systemctl mask dnsmasq.service"), or by disabling DHCP/DNS service on the HOTSPOT interface.
 1. Enable ssh by creating the file */boot/ssh*.
