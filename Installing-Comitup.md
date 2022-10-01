@@ -7,6 +7,11 @@ If you prefer, you can install the package to an existing Raspbios installation:
    `sudo apt-get install comitup`
 
    Newer(better) versions are available via the [Comitup Repository](https://davesteele.github.io/comitup/ppa.html), which also has **important fixes** to support packages. This applies particularly to those running Buster.
+1. Enable the NetworkManager service
+
+    `sudo systemctl enable NetworkManager.service`
+
+
 1. Allow NetworkManager to manage the wifi interfaces by removing references to them from */etc/network/interfaces*.
 1. Rename or delete */etc/wpa_supplicant/wpa_supplicant.conf*.
 1. The *systemd.resolved* service should be disabled and masked to avoid contention for providing DNS service. EDIT - there is a reported [alternate method](https://github.com/davesteele/comitup/issues/209#issuecomment-1209916831) to keep the service from interfering.
@@ -30,6 +35,7 @@ As root:
     systemctl mask dhcpd.service
     systemctl mask dhcpcd.service
     systemctl mask wpa-supplicant.service
+    systemctl enable NetworkManager.service
     touch /boot/ssh
 
 Reboot
