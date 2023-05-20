@@ -7,6 +7,9 @@ If you prefer, you can install the package to an existing Raspbios installation:
    `sudo apt-get install comitup`
 
    Newer(better) versions are available via the [Comitup Repository](https://davesteele.github.io/comitup/ppa.html), which also has **important fixes** to support packages. This applies particularly to those running Buster.
+
+   Note that there is also a third-party [RPM repo](https://github.com/davesteele/comitup/issues/222) available.
+
 1. Enable the NetworkManager service
 
     `sudo systemctl enable NetworkManager.service`
