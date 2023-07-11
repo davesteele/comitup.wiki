@@ -43,4 +43,6 @@ As root:
 
 Reboot
 
-There is a user-submitted [script](https://github.com/davesteele/comitup/issues/215) to automate this process.
+There is a user-submitted script to [automate this process](https://github.com/davesteele/comitup/issues/215).
+
+Another submitted script [imports any defined networks](https://github.com/davesteele/comitup/issues/227#issuecomment-1630785237) from wpa_supplicant.
