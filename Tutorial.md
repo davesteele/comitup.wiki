@@ -39,7 +39,7 @@ Insert the microSD card into the Raspberry Pi, and apply power. The first boot w
 
 Using a Wifi-enabled computer, smart phone, or tablet, view a list of available Wifi Access Points. You should see one named 'comitup-' followed by a number of digits (remember this number). Connect to this Hotspot.
 
-If all you want to do is connect with the Pi, you are done at this point. Connect via ssh to pi@raspberrypi.local or pi@comitup-&lt;nnn&gt;.local, or to pi@10.41.0.1.
+If all you want to do is connect with the Pi, you are done at this point. Connect via ssh to comitup@raspberrypi.local or comitup@comitup-&lt;nnn&gt;.local, or to comitup@10.41.0.1 (where "comitup" is the default user on the Comitup Image).
 
 If you want your Pi and workstation to also have connectivity to the Internet, continue to the next step.
 
