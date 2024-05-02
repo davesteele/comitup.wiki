@@ -61,7 +61,7 @@ A good first step at this point is to update your operating system to the latest
     sudo apt-get upgrade
     sudo apt-get dist-upgrade
 
-The default password for the "pi" user is "raspberry". Be sure to change it once you have logged in:
+The default password for the "comitup" user is "comitup". Be sure to change it once you have logged in:
 
     passwd
 
