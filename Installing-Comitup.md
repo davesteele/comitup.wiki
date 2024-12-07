@@ -46,3 +46,5 @@ Reboot
 There is a user-submitted script to [automate this process](https://github.com/davesteele/comitup/issues/215).
 
 Another submitted script [imports any defined networks](https://github.com/davesteele/comitup/issues/227#issuecomment-1630785237) from wpa_supplicant.
+
+11-2024 - Rasbios images are now disabling Wi-Fi if a regulatory domain is not set (the startup default). See [gist](https://gist.github.com/davesteele/9b5f566ad976b083b3c278e0e1fdfcfe) for a workaround.
