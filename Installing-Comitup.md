@@ -27,7 +27,7 @@ TL;DR
 
 As root:
 
-    wget https://davesteele.github.io/comitup/latest/davesteele-comitup-apt-source_latest.deb
+    wget https://davesteele.github.io/comitup/latest/davesteele-comitup-apt-source_latest.html
     dpkg -i --force-all davesteele-comitup-apt-source_latest.deb
     rm davesteele-comitup-apt-source_latest.deb
     apt-get update
