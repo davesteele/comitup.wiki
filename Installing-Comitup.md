@@ -25,11 +25,12 @@ If you prefer, you can install the package to an existing Raspbios installation:
 
 TL;DR
 
+First, download the latest davesteele-comitup-apt deb from the [archive](https://davesteele.github.io/comitup/archive.html) page
+
 As root:
 
-    wget https://davesteele.github.io/comitup/latest/davesteele-comitup-apt-source_latest.html
-    dpkg -i --force-all davesteele-comitup-apt-source_latest.deb
-    rm davesteele-comitup-apt-source_latest.deb
+    dpkg -i --force-all davesteele-comitup-apt-source_*.deb
+    rm davesteele-comitup-apt-source_*.deb
     apt-get update
     apt-get install comitup comitup-watch
     rm /etc/network/interfaces
